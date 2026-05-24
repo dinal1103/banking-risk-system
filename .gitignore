@@ -1,7 +1,38 @@
+# Python virtual environment
 venv/
+env/
+
+# Python cache files
 __pycache__/
-.env
-data/raw/
-models/
 *.pyc
+*.pyo
+*.pyd
+.Python
+
+# Environment secrets — NEVER commit this
+.env
+
+# Kaggle raw data — too large for GitHub
+data/raw/
+
+# Trained model files — regenerate locally
+models/
+
+# Jupyter notebook checkpoints
 .ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
+
+# Mac system files
+.DS_Store
+
+# Pytest cache
+.pytest_cache/
+
+# Distribution/build
+dist/
+build/
+*.egg-info/
+new.md
